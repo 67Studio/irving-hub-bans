@@ -1,3 +1,10 @@
 {
-  "bannedUsers": []
+  "bannedUsers": [
+    {
+      "username": "nieve_demangocontaji",
+      "reason": "... .--. .---",
+      "banned_at": "2026-12-11T22:59:23.839Z",
+      "expires_at": null
+    }
+  ]
 }
