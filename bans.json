@@ -41,6 +41,12 @@
       "reason": "UWU",
       "banned_at": "2026-12-19T16:48:52.257Z",
       "expires_at": null
+    },
+    {
+      "username": "jorgejuegajuegos73",
+      "reason": "CHATGPT.",
+      "banned_at": "2026-12-22T16:42:34.701Z",
+      "expires_at": null
     }
   ]
 }
